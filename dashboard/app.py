@@ -54,6 +54,14 @@ st.markdown("""
         padding: 10px 20px;
         background-color: #262730;
         border-radius: 5px;
+        color: #ffffff !important;
+    }
+    .stTabs [data-baseweb="tab"] p {
+        color: #ffffff !important;
+        font-weight: 600;
+    }
+    .stTabs [aria-selected="true"] {
+        background-color: #FF4500 !important;
     }
 </style>
 """, unsafe_allow_html=True)
@@ -312,9 +320,9 @@ def main():
                 filtered = posts_df.copy()
                 
                 if search_query:
-                    mask = filtered['title'].str.contains(search_query, case=False, na=False)
-                    if 'selftext' in filtered:
-                        mask |= filtered['selftext'].str.contains(search_query, case=False, na=False)
+                    mask = filtered['title'].astype(str).str.contains(search_query, case=False, na=False)
+                    if 'selftext' in filtered.columns:
+                        mask |= filtered['selftext'].astype(str).str.contains(search_query, case=False, na=False)
                     filtered = filtered[mask]
                 
                 if min_score > 0:
@@ -330,6 +338,24 @@ def main():
                 
                 st.write(f"Found {len(filtered)} results")
                 st.dataframe(filtered[['title', 'score', 'num_comments', 'post_type', 'author', 'created_utc']].head(50))
+
+                # Show images for search results
+                image_posts = filtered[filtered['post_type'].astype(str).isin(['image', 'video'])] if 'post_type' in filtered.columns else pd.DataFrame()
+                if len(image_posts) > 0:
+                    st.divider()
+                    st.write("**Media from results:**")
+                    media_dir = Path(__file__).parent.parent / 'data' / f'r_{selected_sub}' / 'media' / 'images'
+                    if media_dir.exists():
+                        for row_start in range(0, min(len(image_posts), 9), 3):
+                            row_posts = image_posts.iloc[row_start:row_start+3]
+                            cols = st.columns(3)
+                            for i, (_, post) in enumerate(row_posts.iterrows()):
+                                with cols[i]:
+                                    post_id = str(post.get('id', ''))
+                                    matched = list(media_dir.glob(f"{post_id}*"))
+                                    if matched:
+                                        st.image(str(matched[0]), width='stretch')
+                                    st.caption(str(post.get('title', ''))[:50])
 
         with tab_map["💬 Comments"]:
             st.header("💬 Comments Analysis")
@@ -641,13 +667,29 @@ def main():
                     # Preview recent images
                     if images:
                         st.write("**Recent Images:**")
-                        preview_cols = st.columns(min(5, len(images)))
-                        for i, img in enumerate(images[:5]):
-                            with preview_cols[i]:
-                                try:
-                                    st.image(str(img), width=100)
-                                except:
-                                    st.text(img.name[:15])
+                        for row_start in range(0, len(images), 3):
+                            row_imgs = images[row_start:row_start+3]
+                            preview_cols = st.columns(3)
+                            for i, img in enumerate(row_imgs):
+                                with preview_cols[i]:
+                                    try:
+                                        st.image(str(img), width='stretch')
+                                    except:
+                                        st.text(img.name[:15])
+
+                    # Preview videos
+                    if videos:
+                        st.write("**Recent Videos:**")
+                        for row_start in range(0, len(videos), 2):
+                            row_vids = videos[row_start:row_start+2]
+                            vid_cols = st.columns(2)
+                            for i, vid in enumerate(row_vids):
+                                with vid_cols[i]:
+                                    try:
+                                        st.video(str(vid))
+                                        st.caption(vid.name[:30])
+                                    except:
+                                        st.text(vid.name[:30])
             else:
                 st.info(f"No media found for {selected_sub}. Run with `--mode full` to download media.")
     

@@ -1,0 +1,184 @@
+==================================================
+🤖 UNIVERSAL REDDIT SCRAPER SUITE
+==================================================
+🚀 Starting FULL HISTORY scrape for r/technology
+   📊 Target posts: 50
+   🖼️  Download media: True
+   💬 Scrape comments: True
+   🔌 Plugins enabled: False
+--------------------------------------------------
+✅ Database initialized
+📋 Job started: f73e88d4
+
+📡 Fetching from: https://libreddit.northboot.xyz
+   ⚠️ Error with https://libreddit.northboot.xyz: HTTPSConnectionPool(host='libreddit.northboot.xyz', port=443): Max retries exceeded with url: /r/technology/new.json?limit=50&raw_json=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='libreddit.northboot.xyz', port=443) at 0x20b30e4b4d0>, 'Connection to libreddit.northboot.xyz timed out. (connect timeout=15)'))
+
+📡 Fetching from: https://redlib.vsls.cz
+   ⚠️ Error with https://redlib.vsls.cz: HTTPSConnectionPool(host='redlib.vsls.cz', port=443): Max retries exceeded with url: /r/technology/new.json?limit=50&raw_json=1 (Caused by NameResolutionError("HTTPSConnection(host='redlib.vsls.cz', port=443): Failed to resolve 'redlib.vsls.cz' ([Errno 11001] getaddrinfo failed)"))
+
+📡 Fetching from: https://r.nf
+
+📡 Fetching from: https://redlib.catsarch.com
+
+📡 Fetching from: https://redlib.tux.pizza
+   ⚠️ Error with https://redlib.tux.pizza: HTTPSConnectionPool(host='redlib.tux.pizza', port=443): Max retries exceeded with url: /r/technology/new.json?limit=50&raw_json=1 (Caused by NewConnectionError("HTTPSConnection(host='redlib.tux.pizza', port=443): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+
+📡 Fetching from: https://old.reddit.com
+   Found 50 posts in this batch
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: TP-Link Meets With FCC About Router Ban ...
+   + Scraped 4 comments
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: Palantir and the New Order: Neoliberalis...
+   + Scraped 6 comments
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: Pentagon wants $54B for drones, more tha...
+   + Scraped 47 comments
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: SK Hynix to invest about $13 bln in a ne...
+   + Scraped 1 comments
+   + Downloaded: 1 images, 0 videos
+   + Downloaded: 1 images, 0 videos
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: Apple Bets New CEO John Ternus Will Brin...
+   + Scraped 1 comments
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: Mark Zuckerberg's Meta to all employees ...
+   + Scraped 64 comments
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: Jackson County neighbors voiced concerns...
+   + Scraped 2 comments
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: AI can help protect threatened languages...
+   + Scraped 1 comments
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: Liberals’ push to ban social media and A...
+   + Scraped 34 comments
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: Internal emails show how Amazon raises p...
+   + Scraped 49 comments
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: CATL claims 6-minute charge and 1,500km ...
+   + Scraped 17 comments
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: The 30th Annual Webby Awards honors Clau...
+   + Scraped 1 comments
+   + Downloaded: 1 images, 0 videos
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: US authorities probe possible ChatGPT in...
+   + Scraped 1 comments
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: Why are respected film-makers suddenly e...
+   + Scraped 7 comments
+   + Downloaded: 1 images, 0 videos
+   + Downloaded: 1 images, 0 videos
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: SpaceX says it can buy Cursor later this...
+   + Scraped 9 comments
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: Hackers Reconstructed a Wrecked Car's Ev...
+   + Scraped 1 comments
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: Meta employees are up in arms over a man...
+   + Scraped 91 comments
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: Mozilla Used Anthropic’s Mythos to Find ...
+   + Scraped 71 comments
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: This AI Tool Rips Off Open Source Softwa...
+   + Scraped 11 comments
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: SpaceX is working with Cursor and has an...
+   + Scraped 5 comments
+   💬 Fetching comments for: Bone-Strengthening Discovery Could Rever...
+   + Scraped 1 comments
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: Maryland becomes first state to pass bil...
+   + Scraped 20 comments
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: Monterey Park, California has banned any...
+   + Scraped 35 comments
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: Sauce company Prego reveals limited edit...
+   + Scraped 89 comments
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: Meta will start tracking employees’ scre...
+   + Scraped 38 comments
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: Iran claims US used backdoors in network...
+   + Scraped 90 comments
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: GM suspends next-gen electric trucks as ...
+   + Scraped 77 comments
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: Framework’s CEO on the RAM crisis and cr...
+   + Scraped 51 comments
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: Framework Laptop 13 Pro is a major overh...
+   + Scraped 7 comments
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: Dutch central bank chooses Lidl for Euro...
+   + Scraped 22 comments
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: OpenAI Gets Florida Criminal Probe Over ...
+   + Scraped 1 comments
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: X makes it 1,900% more expensive to post...
+   + Scraped 75 comments
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: US government ramps up mass surveillance...
+   + Scraped 46 comments
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: Challenge over Met Police's use of live ...
+   + Scraped 1 comments
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: Celebrities will be able to find and req...
+   + Scraped 23 comments
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: Microsoft cuts Xbox Game Pass price, to ...
+   + Scraped 70 comments
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: Almost 75,000 AI songs are uploaded to D...
+   + Scraped 94 comments
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: Man with Instagram handle ‘ihackedthegov...
+   + Scraped 63 comments
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: Meta to start capturing employee mouse m...
+   + Scraped 87 comments
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: CATL’s new LFP battery can charge from 1...
+   + Scraped 5 comments
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: Microsoft cuts Game Pass subscription pr...
+   + Scraped 90 comments
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: Ordering with the Starbucks ChatGPT app ...
+   + Scraped 18 comments
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: Kremlin forcing big firms to join ‘witch...
+   + Scraped 1 comments
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: This pasta sauce wants to record your fa...
+   + Scraped 16 comments
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: LA Unified School District Set to Limit ...
+   + Scraped 2 comments
+✅ Saved 50 new posts
+💬 Saved 1445 comments
+
+📊 Progress: 50/50 posts
+   🖼️  Images: 49 | 🎬 Videos: 0
+   💬 Comments: 1445
+
+⏸️ Cooling down (3s)...
+✅ Job f73e88d4 completed: 50 posts, 1445 comments in 190.3s
+
+==================================================
+✅ SCRAPE COMPLETE!
+   📁 Data saved to: data/r_technology
+   📊 Total posts: 50
+   🖼️  Total images: 49
+   🎬 Total videos: 0
+   💬 Total comments: 1445
+   ⏱️  Duration: 190.2s

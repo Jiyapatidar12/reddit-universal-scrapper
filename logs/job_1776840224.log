@@ -1,0 +1,42 @@
+==================================================
+🤖 UNIVERSAL REDDIT SCRAPER SUITE
+==================================================
+🚀 Starting FULL HISTORY scrape for r/IndiaMemes
+   📊 Target posts: 50
+   🖼️  Download media: False
+   💬 Scrape comments: False
+   🔌 Plugins enabled: False
+--------------------------------------------------
+✅ Database initialized
+📋 Job started: c1fe77c7
+
+📡 Fetching from: https://libreddit.northboot.xyz
+   ⚠️ Error with https://libreddit.northboot.xyz: HTTPSConnectionPool(host='libreddit.northboot.xyz', port=443): Max retries exceeded with url: /r/IndiaMemes/new.json?limit=50&raw_json=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='libreddit.northboot.xyz', port=443) at 0x1a749b4b4d0>, 'Connection to libreddit.northboot.xyz timed out. (connect timeout=15)'))
+
+📡 Fetching from: https://redlib.tux.pizza
+   ⚠️ Error with https://redlib.tux.pizza: HTTPSConnectionPool(host='redlib.tux.pizza', port=443): Max retries exceeded with url: /r/IndiaMemes/new.json?limit=50&raw_json=1 (Caused by NewConnectionError("HTTPSConnection(host='redlib.tux.pizza', port=443): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it"))
+
+📡 Fetching from: https://r.nf
+
+📡 Fetching from: https://redlib.vsls.cz
+   ⚠️ Error with https://redlib.vsls.cz: HTTPSConnectionPool(host='redlib.vsls.cz', port=443): Max retries exceeded with url: /r/IndiaMemes/new.json?limit=50&raw_json=1 (Caused by NameResolutionError("HTTPSConnection(host='redlib.vsls.cz', port=443): Failed to resolve 'redlib.vsls.cz' ([Errno 11001] getaddrinfo failed)"))
+
+📡 Fetching from: https://old.reddit.com
+   Found 50 posts in this batch
+✅ Saved 50 new posts
+
+📊 Progress: 50/50 posts
+   🖼️  Images: 0 | 🎬 Videos: 0
+   💬 Comments: 0
+
+⏸️ Cooling down (3s)...
+✅ Job c1fe77c7 completed: 50 posts, 0 comments in 44.2s
+
+==================================================
+✅ SCRAPE COMPLETE!
+   📁 Data saved to: data/r_IndiaMemes
+   📊 Total posts: 50
+   🖼️  Total images: 0
+   🎬 Total videos: 0
+   💬 Total comments: 0
+   ⏱️  Duration: 44.2s

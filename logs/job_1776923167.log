@@ -1,0 +1,227 @@
+==================================================
+🤖 UNIVERSAL REDDIT SCRAPER SUITE
+==================================================
+🚀 Starting FULL HISTORY scrape for r/USA
+   📊 Target posts: 100
+   🖼️  Download media: True
+   💬 Scrape comments: True
+   🔌 Plugins enabled: False
+--------------------------------------------------
+✅ Database initialized
+📋 Job started: c5d96335
+
+📡 Fetching from: https://redlib.vsls.cz
+   ⚠️ Error with https://redlib.vsls.cz: HTTPSConnectionPool(host='redlib.vsls.cz', port=443): Max retries exceeded with url: /r/USA/new.json?limit=100&raw_json=1 (Caused by NameResolutionError("HTTPSConnection(host='redlib.vsls.cz', port=443): Failed to resolve 'redlib.vsls.cz' ([Errno 11001] getaddrinfo failed)"))
+
+📡 Fetching from: https://old.reddit.com
+   Found 100 posts in this batch
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: Is This the End of the Road for the Heri...
+   + Scraped 3 comments
+   + Downloaded: 1 images, 0 videos
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: SHOCK POLL: Trump Approval Craters to 33...
+   + Scraped 12 comments
+   + Downloaded: 1 images, 0 videos
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: Is It TREASON To Criticize Dear Leader A...
+   + Scraped 1 comments
+   + Downloaded: 1 images, 0 videos
+   + Downloaded: 3 images, 0 videos
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: 'Reckoning' as Catholic voters 'twist th...
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: Trump and Netanyahu Have Royally Screwed...
+   + Scraped 2 comments
+   💬 Fetching comments for: Many Americans question Trump’s temperam...
+   + Scraped 1 comments
+   + Downloaded: 3 images, 0 videos
+   💬 Fetching comments for: No lies were detected....
+   + Downloaded: 1 images, 0 videos
+   + Downloaded: 1 images, 0 videos
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: The next Trump-Russia/Ukraine scandal he...
+   + Scraped 1 comments
+   + Downloaded: 1 images, 0 videos
+   + Downloaded: 1 images, 1 videos
+   + Downloaded: 1 images, 0 videos
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: GOP gaslights on gas prices...
+   + Scraped 1 comments
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: The Atlantic Drops a Bomb on Kash Patel...
+   + Scraped 1 comments
+   + Downloaded: 1 images, 0 videos
+   + Downloaded: 1 images, 0 videos
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: Why conservatives think they own religio...
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: Robert F. Kennedy Jr. Nowhere Near As Go...
+   + Scraped 2 comments
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: US Army is deploying $3,000 drones to sh...
+   + Scraped 1 comments
+   + Downloaded: 1 images, 0 videos
+   + Downloaded: 3 images, 0 videos
+   💬 Fetching comments for: Pedo Warmonger Assolini Trump doesn’t ca...
+   + Scraped 2 comments
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: Deaths of migrants in ICE custody hit re...
+   + Scraped 5 comments
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: We Forget About ‘Alligator Alcatraz’ at ...
+   + Scraped 1 comments
+   + Downloaded: 1 images, 0 videos
+   + Downloaded: 1 images, 0 videos
+   + Downloaded: 1 images, 0 videos
+   + Downloaded: 1 images, 0 videos
+   + Downloaded: 3 images, 0 videos
+   💬 Fetching comments for: Now I fully understand how Pedo Warmonge...
+   + Downloaded: 1 images, 0 videos
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: Pope Leo turns the tables on Trump — as ...
+   + Scraped 2 comments
+   + Downloaded: 1 images, 0 videos
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: The Trump Administration Is in a Psychot...
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: As Americans Struggle With Soaring Price...
+   + Scraped 2 comments
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: Turns out the MAGAT “Bible verse” wasn’t...
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: The writing is on the wall: Trump lashes...
+   + Scraped 1 comments
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: Pope slams ‘tyrants’ who spend billions ...
+   + Downloaded: 1 images, 1 videos
+   💬 Fetching comments for: He thinks he's smarter than the POPE?: N...
+   + Downloaded: 1 images, 1 videos
+   + Downloaded: 1 images, 0 videos
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: The Pope Just Ended Pete Hegseth...
+   + Scraped 3 comments
+   + Downloaded: 1 images, 0 videos
+   + Downloaded: 1 images, 0 videos
+   + Downloaded: 1 images, 1 videos
+   💬 Fetching comments for: Foreign leaders won’t even take Trump’s ...
+   + Scraped 1 comments
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: FAKE PASTOR....
+   + Downloaded: 1 images, 1 videos
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: Trump DOJ rallies behind convicted infor...
+   + Downloaded: 1 images, 0 videos
+   + Downloaded: 1 images, 0 videos
+   + Downloaded: 1 images, 0 videos
+   + Downloaded: 1 images, 0 videos
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: Republicans Break Ranks in Humiliating S...
+   + Scraped 1 comments
+   + Downloaded: 1 images, 0 videos
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: Mamdani introduces “pied-a-tierre tax” o...
+   + Scraped 1 comments
+   + Downloaded: 1 images, 1 videos
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: Fresh Off AI Jesus Scandal, Trump Posts ...
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: Are Catholic Converts Generally Encourag...
+   + Scraped 2 comments
+   + Downloaded: 3 images, 0 videos
+   💬 Fetching comments for: Democrats really need a new leader. Chuc...
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: Trump axes Catholic Charities funding am...
+   + Downloaded: 1 images, 0 videos
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: The DOJ keeps showering Jan. 6 rioters w...
+   + Scraped 2 comments
+   + Downloaded: 1 images, 1 videos
+   + Downloaded: 1 images, 1 videos
+   + Downloaded: 1 images, 1 videos
+   💬 Fetching comments for: FURIOUS World Leaders PREPARE to OUST Tr...
+   + Scraped 5 comments
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: Hungary’s New Leader Reveals Viktor Orbá...
+   + Scraped 1 comments
+   + Downloaded: 3 images, 0 videos
+   💬 Fetching comments for: Happy Blasphemy Day, MAGATS! 🙏 Don’t wor...
+   + Scraped 2 comments
+   + Downloaded: 1 images, 0 videos
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: 'Blindsided': US farmers strained as fer...
+   + Scraped 2 comments
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: Unearthed FBI doc undercuts White House ...
+   + Downloaded: 1 images, 1 videos
+   💬 Fetching comments for: Israel holds Holocaust Memorial Day cere...
+   + Downloaded: 3 images, 0 videos
+   💬 Fetching comments for: Even Nazi Groyper don’t like this Pedo W...
+   + Scraped 1 comments
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: Gunny speaks out. He’s the Real American...
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: Staunch Trump Supporters Are Now Asking ...
+   + Downloaded: 1 images, 0 videos
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: New study reveals what the White House d...
+   + Scraped 1 comments
+   + Downloaded: 1 images, 0 videos
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: 'You're all cowards': MAGA lawmaker drow...
+   + Scraped 1 comments
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: Trump owes Pope Leo an apology, says US ...
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: Trump Deletes Photo of Himself as Jesus ...
+   + Scraped 7 comments
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: JD Vance Is The Most Malignant Force In ...
+   + Scraped 1 comments
+   + Downloaded: 1 images, 0 videos
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: Trump Posts Image of Himself as Jesus...
+   + Downloaded: 1 images, 0 videos
+   + Downloaded: 1 images, 0 videos
+   + Downloaded: 1 images, 0 videos
+   + Downloaded: 3 images, 0 videos
+   💬 Fetching comments for: NO WORDS. THIS IS BEYOND DISGUSTING....
+   + Scraped 61 comments
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: Only President Barack Obama truly showed...
+   + Scraped 6 comments
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: Hungary’s Orbán Concedes Defeat; Trump a...
+   + Scraped 8 comments
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: Melania, Epstein, and the Strange White ...
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: We’re not suddenly agreeing with Megyn K...
+   + Scraped 2 comments
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: THIS....
+   + Scraped 3 comments
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: Trump said he cares about working people...
+   + Scraped 4 comments
+   + Downloaded: 1 images, 0 videos
+   💬 Fetching comments for: Americans say their incomes can’t keep u...
+   + Scraped 1 comments
+✅ Saved 100 new posts
+💬 Saved 154 comments
+
+📊 Progress: 100/100 posts
+   🖼️  Images: 112 | 🎬 Videos: 10
+   💬 Comments: 154
+
+⏸️ Cooling down (3s)...
+✅ Job c5d96335 completed: 100 posts, 154 comments in 356.7s
+
+==================================================
+✅ SCRAPE COMPLETE!
+   📁 Data saved to: data/r_USA
+   📊 Total posts: 100
+   🖼️  Total images: 112
+   🎬 Total videos: 10
+   💬 Total comments: 154
+   ⏱️  Duration: 356.7s
