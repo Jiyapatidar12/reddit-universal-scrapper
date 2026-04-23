@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🤖 Universal Reddit Scraper Suite
 
 [![Docker Build & Publish](https://github.com/ksanjeev284/reddit-universal-scraper/actions/workflows/docker-publish.yml/badge.svg)](https://github.com/ksanjeev284/reddit-universal-scraper/actions/workflows/docker-publish.yml)
@@ -333,3 +334,7 @@ MIT License - Feel free to use, modify, and distribute.
 ## 🤝 Contributing
 
 Pull requests welcome! For major changes, please open an issue first.
+=======
+# reddit-universal-scrapper
+A powerful and scalable Reddit scraper to extract posts, comments, and metadata with ease.
+>>>>>>> 77df62e3b4fd647aaaa7ffcf1d918eed50a6ab8b
